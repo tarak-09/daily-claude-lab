@@ -100,3 +100,4 @@ on an open one (`revise`), or nothing (`skip`, with the reason).
 | 2026-12-04 | skip | - | no eligible repository: history still lists other contributors, run the reattribute-history workflow once | - | success |
 | 2026-12-05 | skip | - | no eligible repository: history still lists other contributors, run the reattribute-history workflow once | - | success |
 | 2026-12-06 | skip | - | no eligible repository: history still lists other contributors, run the reattribute-history workflow once | - | success |
+| 2026-12-07 | skip | - | no eligible repository: history still lists other contributors, run the reattribute-history workflow once | - | success |
